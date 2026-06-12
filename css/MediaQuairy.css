@@ -1,0 +1,274 @@
+@media (min-width: 640px) and (max-width: 767.98px) {
+  .user-data .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .user-data .container .logo-section .state {
+    display: block;
+  }
+  .user-data .container .state {
+    display: none;
+  }
+  .user-data .container .links-section .links-img {
+    width: 130px;
+  }
+  .user-data .container .links-section .links-img img {
+    width: 33%;
+  }
+  .user-data .container .links-section .links-img p {
+    display: block;
+  }
+}
+
+@media (min-width: 767px) and (max-width: 768.98px) {
+  .sidebar {
+    width: 20rem;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 55;
+  }
+}
+
+@media (min-width: 768.98px) and (max-width: 1280px) {
+  .user-data .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .user-data .container .logo-section .state {
+    display: block;
+  }
+  .user-data .container .state {
+    display: none;
+  }
+  .user-data .container .links-section .links-img {
+    width: 130px;
+  }
+  .user-data .container .links-section .links-img img {
+    width: 33%;
+  }
+  .user-data .container .links-section .links-img p {
+    display: block;
+  }
+  .all-website .all-sections {
+    margin-right: 65px;
+    padding: 32px;
+  }
+  .all-website .sidebar {
+    display: flex;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 4rem;
+  }
+  .sidebar .logo-section .logo-text {
+    display: none;
+  }
+  .sidebar .menu span {
+    display: none;
+  }
+  .sidebar .quick-actions h4 {
+    display: none;
+  }
+  .sidebar .quick-actions .actions span {
+    display: none;
+  }
+  .all-sections .user-money .container {
+    display: grid;
+    grid-template-areas: "money-one money-two money-three";
+  }
+  .all-sections .user-activity > .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    grid-template-areas:
+      "new-activity income-vs-spent"
+      "transactions transactions"
+      "monthly-invoice account-summary"
+      "all-overview pay-way";
+  }
+  .all-sections .user-activity .container .new-activity {
+    grid-area: new-activity;
+  }
+
+  .all-sections .user-activity .container .income-vs-spent {
+    grid-area: income-vs-spent;
+    padding: 24px;
+    background-color: #fff;
+    height: 100%;
+  }
+
+  .all-sections .user-activity .container .transactions {
+    grid-area: transactions;
+  }
+
+  .all-sections .user-activity .container .monthly-invoice {
+    grid-area: monthly-invoice;
+  }
+
+  .all-sections .user-activity .container .account-summary {
+    grid-area: account-summary;
+  }
+
+  .all-sections .user-activity .container .pay-way {
+    grid-area: pay-way;
+    height: 100%;
+    padding: 32px;
+  }
+  .all-sections .user-activity .container .pay-way .box {
+    height: 100%;
+  }
+
+  .all-sections .user-activity .container .all-overview {
+    grid-area: all-overview;
+    height: 100%;
+    padding: 32px;
+  }
+  .all-sections .user-activity .container .all-overview .box {
+    height: 100%;
+  }
+  .account-summary .box .trade-account {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .all-website .all-sections {
+    margin-right: 256px;
+    padding: 32px;
+  }
+  .all-website .sidebar {
+    display: flex;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+  }
+
+  .user-data .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .user-data .container .logo-section .state {
+    display: block;
+  }
+  .user-data .container .state {
+    display: none;
+  }
+  .user-data .container .links-section .links-img {
+    width: 130px;
+  }
+  .user-data .container .links-section .links-img img {
+    width: 33%;
+  }
+  .user-data .container .links-section .links-img p {
+    display: block;
+  }
+
+  .all-sections .user-money .container {
+    display: grid;
+    grid-template-areas: "money-one money-two money-three";
+  }
+  .all-sections .user-activity > .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 أعمدة لكل صف */
+    /* grid-template-rows: auto; */
+    grid-template-areas:
+      "new-activity transactions transactions"
+      "monthly-invoice transactions transactions"
+      "all-overview income-vs-spent pay-way"
+      "all-overview account-summary pay-way";
+  }
+  .all-sections .user-activity .container .new-activity {
+    grid-area: new-activity;
+  }
+
+  .all-sections .user-activity .container .income-vs-spent {
+    grid-area: income-vs-spent;
+    padding: 24px;
+    background-color: #fff;
+    height: 100%;
+  }
+
+  .all-sections .user-activity .container .transactions .table-transactions{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .all-sections .user-activity .container .transactions {
+    grid-area: transactions;
+    display: grid;
+  }
+
+  .all-sections .user-activity .container .monthly-invoice {
+    grid-area: monthly-invoice;
+  }
+
+  .all-sections .user-activity .container .account-summary {
+    grid-area: account-summary;
+  }
+
+  .all-sections .user-activity .container .pay-way {
+    grid-area: pay-way;
+    height: 100%;
+    padding: 32px;
+  }
+  .all-sections .user-activity .container .pay-way .box {
+    height: 100%;
+  }
+
+  .all-sections .user-activity .container .all-overview {
+    grid-area: all-overview;
+    height: 100%;
+    padding: 32px;
+  }
+  .all-sections .user-activity .container .all-overview .box {
+    height: 100%;
+  }
+  .account-summary .box .trade-account {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+
+  thead tr th {
+  padding: 12px 8px;
+
+}
+.table-transactions table tbody .personal-info {
+    padding: 12px 8px;
+}
+.date {
+    padding:12px 8px ;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+.table-transactions table tbody .personal-info .personal-contant p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+.amount {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+  .all-sections .user-activity .container > div {
+    width: 100%;
+    height: 100%;
+}
+}
